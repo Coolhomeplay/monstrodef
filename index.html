@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" data-scrapbook-source=""
+  data-scrapbook-create="20260320050031084" data-scrapbook-adoptedstylesheet-0=":host { z-index: var(--apkt-tokens-core-zIndex); display: block; backface-visibility: hidden; position: fixed; inset: 0px; pointer-events: none; opacity: 0; background-color: var(--apkt-tokens-theme-overlay); backdrop-filter: blur(0px); transition: opacity var(--apkt-durations-lg) var(--apkt-easings-ease-out-power-2),
+      backdrop-filter var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-2); will-change: opacity; }
+
+:host(.open) { opacity: 1; backdrop-filter: blur(8px); }
+
+:host(.appkit-modal) { position: relative; pointer-events: unset; background: none; width: 100%; opacity: 1; }
+
+wui-card { max-width: var(--apkt-modal-width); width: 100%; position: relative; outline: none; transform: translateY(4px); box-shadow: rgba(0, 0, 0, 0.05) 0px 2px 8px 0px; transition: transform var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-2),
+      border-radius var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-1),
+      background-color var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-1),
+      box-shadow var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-1); will-change: border-radius, background-color, transform, box-shadow; background-color: var(--apkt-tokens-theme-backgroundPrimary); padding: var(--local-modal-padding); box-sizing: border-box; }
+
+:host(.open) wui-card { transform: translateY(0px); }
+
+wui-card::before { z-index: 1; pointer-events: none; content: &quot;&quot;; position: absolute; inset: 0px; border-radius: clamp(0px, var(--apkt-borderRadius-8), 44px); transition-property: ; transition-duration: ; transition-timing-function: ; transition-behavior: ; transition-delay: var(--apkt-durations-md); will-change: box-shadow; }
+
+:host([data-mobile-fullscreen=&quot;true&quot;]) wui-card::before { border-radius: 0px; }
+
+:host([data-border=&quot;true&quot;]) wui-card::before { box-shadow: inset 0px 0px 0px 4px var(--apkt-tokens-theme-foregroundSecondary); }
+
+:host([data-border=&quot;false&quot;]) wui-card::before { box-shadow: inset 0px 0px 0px 1px var(--apkt-tokens-theme-borderPrimaryDark); }
+
+:host([data-border=&quot;true&quot;]) wui-card { animation-name: ; animation-duration: ; animation-timing-function: ; animation-iteration-count: ; animation-direction: ; animation-play-state: ; animation-fill-mode: backwards, both; animation-delay: var(--apkt-duration-dynamic); }
+
+:host([data-border=&quot;false&quot;]) wui-card { animation-name: ; animation-duration: ; animation-timing-function: ; animation-iteration-count: ; animation-direction: ; animation-play-state: ; animation-fill-mode: backwards, both; animation-delay: 0s; }
+
+:host(.appkit-modal) wui-card { max-width: var(--apkt-modal-width); }
+
+wui-card[shake=&quot;true&quot;] { animation: fade-in var(--apkt-durations-lg) var(--apkt-easings-ease-out-power-2),
+      w3m-shake var(--apkt-durations-xl)
+        var(--apkt-easings-ease-out-power-2); }
+
+wui-flex { overflow: hidden auto; display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+
+@media (max-height: 700px) and (min-width: 431px) {
+  wui-flex { align-items: flex-start; }
+  wui-card { margin: var(--apkt-spacing-6) 0px; }
+}
+
+@media (max-width: 430px) {
+  :host([data-mobile-fullscreen=&quot;true&quot;]) { height: 100dvh; }
+  :host([data-mobile-fullscreen=&quot;true&quot;]) wui-flex { align-items: stretch; }
+  :host([data-mobile-fullscreen=&quot;true&quot;]) wui-card { max-width: 100%; height: 100%; border-radius: 0px; border: medium; }
+  :host(:not([data-mobile-fullscreen=&quot;true&quot;])) wui-flex { align-items: flex-end; }
+  :host(:not([data-mobile-fullscreen=&quot;true&quot;])) wui-card { max-width: 100%; border-bottom: medium; }
+  :host(:not([data-mobile-fullscreen=&quot;true&quot;])) wui-card[data-embedded=&quot;true&quot;] { border-bottom-left-radius: clamp(0px, var(--apkt-borderRadius-8), 44px); border-bottom-right-radius: clamp(0px, var(--apkt-borderRadius-8), 44px); }
+  :host(:not([data-mobile-fullscreen=&quot;true&quot;])) wui-card:not([data-embedded=&quot;true&quot;]) { border-bottom-left-radius: 0px; border-bottom-right-radius: 0px; }
+  wui-card[shake=&quot;true&quot;] { animation: w3m-shake 0.5s var(--apkt-easings-ease-out-power-2); }
+}
+
+@keyframes fade-in {
+  0% { transform: scale(0.99) translateY(4px); }
+  100% { transform: scale(1) translateY(0px); }
+}
+
+@keyframes w3m-shake {
+  0% { transform: scale(1) rotate(0deg); }
+  20% { transform: scale(1) rotate(-1deg); }
+  40% { transform: scale(1) rotate(1.5deg); }
+  60% { transform: scale(1) rotate(-1.5deg); }
+  80% { transform: scale(1) rotate(1deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+@keyframes card-background-border {
+  0% { background-color: var(--apkt-tokens-theme-backgroundPrimary); }
+  100% { background-color: var(--apkt-tokens-theme-foregroundSecondary); }
+}
+
+@keyframes card-background-default {
+  0% { background-color: var(--apkt-tokens-theme-foregroundSecondary); }
+  100% { background-color: var(--apkt-tokens-theme-backgroundPrimary); }
+}">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="dc4219d4a5faa7af.css" data-precedence="next">
+  <meta name="next-size-adjust" content="">
+  <title>Monstro DeFi | Transparent On-Chain Protocol</title>
+  <meta name="description"
+    content="Monstro DeFi is a transparent, community-driven on-chain protocol built around fixed-supply tokenomics.">
+  <style>
+    @keyframes w3m-shake {
+      0% {
+        transform: scale(1) rotate(0deg);
+      }
+
+      20% {
+        transform: scale(1) rotate(-1deg);
+      }
+
+      40% {
+        transform: scale(1) rotate(1.5deg);
+      }
+
+      60% {
+        transform: scale(1) rotate(-1.5deg);
+      }
+
+      80% {
+        transform: scale(1) rotate(1deg);
+      }
+
+      100% {
+        transform: scale(1) rotate(0deg);
+      }
+    }
+
+    @keyframes w3m-iframe-fade-out {
+      0% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 0;
+      }
+    }
+
+    @keyframes w3m-iframe-zoom-in {
+      0% {
+        transform: translateY(50px);
+        opacity: 0;
+      }
+
+      100% {
+        transform: translateY(0px);
+        opacity: 1;
+      }
+    }
+
+    @keyframes w3m-iframe-zoom-in-mobile {
+      0% {
+        transform: scale(0.95);
+        opacity: 0;
+      }
+
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    :root {
+      --apkt-modal-width: 370px;
+
+      --apkt-visual-size-inherit: inherit;
+      --apkt-visual-size-sm: 40px;
+      --apkt-visual-size-md: 55px;
+      --apkt-visual-size-lg: 80px;
+
+      --apkt-path-network-sm: path('M15.4 2.1a5.21 5.21 0 0 1 5.2 0l11.61 6.7a5.21 5.21 0 0 1 2.61 4.52v13.4c0 1.87-1 3.59-2.6 4.52l-11.61 6.7c-1.62.93-3.6.93-5.22 0l-11.6-6.7a5.21 5.21 0 0 1-2.61-4.51v-13.4c0-1.87 1-3.6 2.6-4.52L15.4 2.1Z'
+        );
+
+      --apkt-path-network-md: path('M43.4605 10.7248L28.0485 1.61089C25.5438 0.129705 22.4562 0.129705 19.9515 1.61088L4.53951 10.7248C2.03626 12.2051 0.5 14.9365 0.5 17.886V36.1139C0.5 39.0635 2.03626 41.7949 4.53951 43.2752L19.9515 52.3891C22.4562 53.8703 25.5438 53.8703 28.0485 52.3891L43.4605 43.2752C45.9637 41.7949 47.5 39.0635 47.5 36.114V17.8861C47.5 14.9365 45.9637 12.2051 43.4605 10.7248Z'
+        );
+
+      --apkt-path-network-lg: path('M78.3244 18.926L50.1808 2.45078C45.7376 -0.150261 40.2624 -0.150262 35.8192 2.45078L7.6756 18.926C3.23322 21.5266 0.5 26.3301 0.5 31.5248V64.4752C0.5 69.6699 3.23322 74.4734 7.6756 77.074L35.8192 93.5492C40.2624 96.1503 45.7376 96.1503 50.1808 93.5492L78.3244 77.074C82.7668 74.4734 85.5 69.6699 85.5 64.4752V31.5248C85.5 26.3301 82.7668 21.5266 78.3244 18.926Z'
+        );
+
+      --apkt-width-network-sm: 36px;
+      --apkt-width-network-md: 48px;
+      --apkt-width-network-lg: 86px;
+
+      --apkt-duration-dynamic: 0ms;
+      --apkt-height-network-sm: 40px;
+      --apkt-height-network-md: 54px;
+      --apkt-height-network-lg: 96px;
+    }
+  </style>
+  <style media="enabled">
+    :root {}
+  </style>
+  <style>
+    :root {}
+  </style>
+  <style>
+    :root {
+      --apkt-colors-black: #202020;
+      --apkt-colors-white: #FFFFFF;
+      --apkt-colors-white010: rgba(255, 255, 255, 0.1);
+      --apkt-colors-accent010: rgba(9, 136, 240, 0.1);
+      --apkt-colors-accent020: rgba(9, 136, 240, 0.2);
+      --apkt-colors-accent030: rgba(9, 136, 240, 0.3);
+      --apkt-colors-accent040: rgba(9, 136, 240, 0.4);
+      --apkt-colors-accent050: rgba(9, 136, 240, 0.5);
+      --apkt-colors-accent060: rgba(9, 136, 240, 0.6);
+      --apkt-colors-accent070: rgba(9, 136, 240, 0.7);
+      --apkt-colors-accent080: rgba(9, 136, 240, 0.8);
+      --apkt-colors-accent090: rgba(9, 136, 240, 0.9);
+      --apkt-colors-accent100: rgba(9, 136, 240, 1.0);
+      --apkt-colors-accentSecondary010: rgba(199, 185, 148, 0.1);
+      --apkt-colors-accentSecondary020: rgba(199, 185, 148, 0.2);
+      --apkt-colors-accentSecondary030: rgba(199, 185, 148, 0.3);
+      --apkt-colors-accentSecondary040: rgba(199, 185, 148, 0.4);
+      --apkt-colors-accentSecondary050: rgba(199, 185, 148, 0.5);
+      --apkt-colors-accentSecondary060: rgba(199, 185, 148, 0.6);
+      --apkt-colors-accentSecondary070: rgba(199, 185, 148, 0.7);
+      --apkt-colors-accentSecondary080: rgba(199, 185, 148, 0.8);
+      --apkt-colors-accentSecondary090: rgba(199, 185, 148, 0.9);
+      --apkt-colors-accentSecondary100: rgba(199, 185, 148, 1.0);
+      --apkt-colors-productWalletKit: #FFB800;
+      --apkt-colors-productAppKit: #FF573B;
+      --apkt-colors-productCloud: #0988F0;
+      --apkt-colors-productDocumentation: #008847;
+      --apkt-colors-neutrals050: #F6F6F6;
+      --apkt-colors-neutrals100: #F3F3F3;
+      --apkt-colors-neutrals200: #E9E9E9;
+      --apkt-colors-neutrals300: #D0D0D0;
+      --apkt-colors-neutrals400: #BBB;
+      --apkt-colors-neutrals500: #9A9A9A;
+      --apkt-colors-neutrals600: #6C6C6C;
+      --apkt-colors-neutrals700: #4F4F4F;
+      --apkt-colors-neutrals800: #363636;
+      --apkt-colors-neutrals900: #2A2A2A;
+      --apkt-colors-neutrals1000: #252525;
+      --apkt-colors-semanticSuccess010: rgba(48, 164, 107, 0.1);
+      --apkt-colors-semanticSuccess020: rgba(48, 164, 107, 0.2);
+      --apkt-colors-semanticSuccess030: rgba(48, 164, 107, 0.3);
+      --apkt-colors-semanticSuccess040: rgba(48, 164, 107, 0.4);
+      --apkt-colors-semanticSuccess050: rgba(48, 164, 107, 0.5);
+      --apkt-colors-semanticSuccess060: rgba(48, 164, 107, 0.6);
+      --apkt-colors-semanticSuccess070: rgba(48, 164, 107, 0.7);
+      --apkt-colors-semanticSuccess080: rgba(48, 164, 107, 0.8);
+      --apkt-colors-semanticSuccess090: rgba(48, 164, 107, 0.9);
+      --apkt-colors-semanticSuccess100: rgba(48, 164, 107, 1.0);
+      --apkt-colors-semanticError010: rgba(223, 74, 52, 0.1);
+      --apkt-colors-semanticError020: rgba(223, 74, 52, 0.2);
+      --apkt-colors-semanticError030: rgba(223, 74, 52, 0.3);
+      --apkt-colors-semanticError040: rgba(223, 74, 52, 0.4);
+      --apkt-colors-semanticError050: rgba(223, 74, 52, 0.5);
+      --apkt-colors-semanticError060: rgba(223, 74, 52, 0.6);
+      --apkt-colors-semanticError070: rgba(223, 74, 52, 0.7);
+      --apkt-colors-semanticError080: rgba(223, 74, 52, 0.8);
+      --apkt-colors-semanticError090: rgba(223, 74, 52, 0.9);
+      --apkt-colors-semanticError100: rgba(223, 74, 52, 1.0);
+      --apkt-colors-semanticWarning010: rgba(243, 161, 63, 0.1);
+      --apkt-colors-semanticWarning020: rgba(243, 161, 63, 0.2);
+      --apkt-colors-semanticWarning030: rgba(243, 161, 63, 0.3);
+      --apkt-colors-semanticWarning040: rgba(243, 161, 63, 0.4);
+      --apkt-colors-semanticWarning050: rgba(243, 161, 63, 0.5);
+      --apkt-colors-semanticWarning060: rgba(243, 161, 63, 0.6);
+      --apkt-colors-semanticWarning070: rgba(243, 161, 63, 0.7);
+      --apkt-colors-semanticWarning080: rgba(243, 161, 63, 0.8);
+      --apkt-colors-semanticWarning090: rgba(243, 161, 63, 0.9);
+      --apkt-colors-semanticWarning100: rgba(243, 161, 63, 1.0);
+      --apkt-fontFamily-regular: Lato-Regular;
+      --apkt-fontFamily-mono: KHTekaMono;
+      --apkt-fontWeight-regular: 400;
+      --apkt-fontWeight-medium: 500;
+      --apkt-textSize-h1: 50px;
+      --apkt-textSize-h2: 44px;
+      --apkt-textSize-h3: 38px;
+      --apkt-textSize-h4: 32px;
+      --apkt-textSize-h5: 26px;
+      --apkt-textSize-h6: 20px;
+      --apkt-textSize-large: 16px;
+      --apkt-textSize-medium: 14px;
+      --apkt-textSize-small: 12px;
+      --apkt-typography-h1-regular-mono-lineHeight: 50px;
+      --apkt-typography-h1-regular-mono-letterSpacing: -3px;
+      --apkt-typography-h1-regular-lineHeight: 50px;
+      --apkt-typography-h1-regular-letterSpacing: -1px;
+      --apkt-typography-h1-medium-lineHeight: 50px;
+      --apkt-typography-h1-medium-letterSpacing: -0.84px;
+      --apkt-typography-h2-regular-mono-lineHeight: 44px;
+      --apkt-typography-h2-regular-mono-letterSpacing: -2.64px;
+      --apkt-typography-h2-regular-lineHeight: 44px;
+      --apkt-typography-h2-regular-letterSpacing: -0.88px;
+      --apkt-typography-h2-medium-lineHeight: 44px;
+      --apkt-typography-h2-medium-letterSpacing: -0.88px;
+      --apkt-typography-h3-regular-mono-lineHeight: 38px;
+      --apkt-typography-h3-regular-mono-letterSpacing: -2.28px;
+      --apkt-typography-h3-regular-lineHeight: 38px;
+      --apkt-typography-h3-regular-letterSpacing: -0.76px;
+      --apkt-typography-h3-medium-lineHeight: 38px;
+      --apkt-typography-h3-medium-letterSpacing: -0.76px;
+      --apkt-typography-h4-regular-mono-lineHeight: 32px;
+      --apkt-typography-h4-regular-mono-letterSpacing: -1.92px;
+      --apkt-typography-h4-regular-lineHeight: 32px;
+      --apkt-typography-h4-regular-letterSpacing: -0.32px;
+      --apkt-typography-h4-medium-lineHeight: 32px;
+      --apkt-typography-h4-medium-letterSpacing: -0.32px;
+      --apkt-typography-h5-regular-mono-lineHeight: 26px;
+      --apkt-typography-h5-regular-mono-letterSpacing: -1.56px;
+      --apkt-typography-h5-regular-lineHeight: 26px;
+      --apkt-typography-h5-regular-letterSpacing: -0.26px;
+      --apkt-typography-h5-medium-lineHeight: 26px;
+      --apkt-typography-h5-medium-letterSpacing: -0.26px;
+      --apkt-typography-h6-regular-mono-lineHeight: 20px;
+      --apkt-typography-h6-regular-mono-letterSpacing: -1.2px;
+      --apkt-typography-h6-regular-lineHeight: 20px;
+      --apkt-typography-h6-regular-letterSpacing: -0.6px;
+      --apkt-typography-h6-medium-lineHeight: 20px;
+      --apkt-typography-h6-medium-letterSpacing: -0.6px;
+      --apkt-typography-lg-regular-mono-lineHeight: 16px;
+      --apkt-typography-lg-regular-mono-letterSpacing: -0.96px;
+      --apkt-typography-lg-regular-lineHeight: 18px;
+      --apkt-typography-lg-regular-letterSpacing: -0.16px;
+      --apkt-typography-lg-medium-lineHeight: 18px;
+      --apkt-typography-lg-medium-letterSpacing: -0.16px;
+      --apkt-typography-md-regular-mono-lineHeight: 14px;
+      --apkt-typography-md-regular-mono-letterSpacing: -0.84px;
+      --apkt-typography-md-regular-lineHeight: 16px;
+      --apkt-typography-md-regular-letterSpacing: -0.14px;
+      --apkt-typography-md-medium-lineHeight: 16px;
+      --apkt-typography-md-medium-letterSpacing: -0.14px;
+      --apkt-typography-sm-regular-mono-lineHeight: 12px;
+      --apkt-typography-sm-regular-mono-letterSpacing: -0.72px;
+      --apkt-typography-sm-regular-lineHeight: 14px;
+      --apkt-typography-sm-regular-letterSpacing: -0.12px;
+      --apkt-typography-sm-medium-lineHeight: 14px;
+      --apkt-typography-sm-medium-letterSpacing: -0.12px;
+      --apkt-tokens-core-backgroundAccentPrimary: color-mix(in srgb, #112968 40%, var(--apkt-tokens-core-backgroundAccentPrimary-base));
+      --apkt-tokens-core-backgroundAccentCertified: color-mix(in srgb, #112968 40%, #C7B994);
+      --apkt-tokens-core-backgroundWalletKit: color-mix(in srgb, #112968 40%, #FFB800);
+      --apkt-tokens-core-backgroundAppKit: color-mix(in srgb, #112968 40%, #FF573B);
+      --apkt-tokens-core-backgroundCloud: color-mix(in srgb, #112968 40%, #0988F0);
+      --apkt-tokens-core-backgroundDocumentation: color-mix(in srgb, #112968 40%, #008847);
+      --apkt-tokens-core-backgroundSuccess: color-mix(in srgb, #112968 40%, rgba(48, 164, 107, 0.20));
+      --apkt-tokens-core-backgroundError: color-mix(in srgb, #112968 40%, rgba(223, 74, 52, 0.20));
+      --apkt-tokens-core-backgroundWarning: color-mix(in srgb, #112968 40%, rgba(243, 161, 63, 0.20));
+      --apkt-tokens-core-textAccentPrimary: color-mix(in srgb, #112968 40%, #4AE0F6);
+      --apkt-tokens-core-textAccentCertified: color-mix(in srgb, #112968 40%, #C7B994);
+      --apkt-tokens-core-textWalletKit: color-mix(in srgb, #112968 40%, #FFB800);
+      --apkt-tokens-core-textAppKit: color-mix(in srgb, #112968 40%, #FF573B);
+      --apkt-tokens-core-textCloud: color-mix(in srgb, #112968 40%, #0988F0);
+      --apkt-tokens-core-textDocumentation: color-mix(in srgb, #112968 40%, #008847);
+      --apkt-tokens-core-textSuccess: color-mix(in srgb, #112968 40%, #30A46B);
+      --apkt-tokens-core-textError: color-mix(in srgb, #112968 40%, #DF4A34);
+      --apkt-tokens-core-textWarning: color-mix(in srgb, #112968 40%, #F3A13F);
+      --apkt-tokens-core-borderAccentPrimary: color-mix(in srgb, #112968 40%, #4AE0F6);
+      --apkt-tokens-core-borderSecondary: color-mix(in srgb, #112968 40%, #C7B994);
+      --apkt-tokens-core-borderSuccess: color-mix(in srgb, #112968 40%, #30A46B);
+      --apkt-tokens-core-borderError: color-mix(in srgb, #112968 40%, #DF4A34);
+      --apkt-tokens-core-borderWarning: color-mix(in srgb, #112968 40%, #F3A13F);
+      --apkt-tokens-core-foregroundAccent010: color-mix(in srgb, #112968 40%, rgba(9, 136, 240, 0.1));
+      --apkt-tokens-core-foregroundAccent020: color-mix(in srgb, #112968 40%, rgba(9, 136, 240, 0.2));
+      --apkt-tokens-core-foregroundAccent040: color-mix(in srgb, #112968 40%, rgba(9, 136, 240, 0.4));
+      --apkt-tokens-core-foregroundAccent060: color-mix(in srgb, #112968 40%, rgba(9, 136, 240, 0.6));
+      --apkt-tokens-core-foregroundSecondary020: color-mix(in srgb, #112968 40%, rgba(199, 185, 148, 0.2));
+      --apkt-tokens-core-foregroundSecondary040: color-mix(in srgb, #112968 40%, rgba(199, 185, 148, 0.4));
+      --apkt-tokens-core-foregroundSecondary060: color-mix(in srgb, #112968 40%, rgba(199, 185, 148, 0.6));
+      --apkt-tokens-core-iconAccentPrimary: color-mix(in srgb, #112968 40%, #4AE0F6);
+      --apkt-tokens-core-iconAccentCertified: color-mix(in srgb, #112968 40%, #C7B994);
+      --apkt-tokens-core-iconSuccess: color-mix(in srgb, #112968 40%, #30A46B);
+      --apkt-tokens-core-iconError: color-mix(in srgb, #112968 40%, #DF4A34);
+      --apkt-tokens-core-iconWarning: color-mix(in srgb, #112968 40%, #F3A13F);
+      --apkt-tokens-core-glass010: rgba(255, 255, 255, 0.1);
+      --apkt-tokens-core-zIndex: 9999;
+      --apkt-tokens-theme-overlay: color-mix(in srgb, #112968 40%, rgba(0, 0, 0, 0.50));
+      --apkt-tokens-theme-backgroundPrimary: color-mix(in srgb, #112968 40%, var(--apkt-tokens-theme-backgroundPrimary-base));
+      --apkt-tokens-theme-backgroundInvert: color-mix(in srgb, #112968 40%, #FFFFFF);
+      --apkt-tokens-theme-textPrimary: color-mix(in srgb, #112968 40%, #FFFFFF);
+      --apkt-tokens-theme-textSecondary: color-mix(in srgb, #112968 40%, #9A9A9A);
+      --apkt-tokens-theme-textTertiary: color-mix(in srgb, #112968 40%, #BBBBBB);
+      --apkt-tokens-theme-textInvert: color-mix(in srgb, #112968 40%, #202020);
+      --apkt-tokens-theme-borderPrimary: color-mix(in srgb, #112968 40%, #2A2A2A);
+      --apkt-tokens-theme-borderPrimaryDark: color-mix(in srgb, #112968 40%, #363636);
+      --apkt-tokens-theme-borderSecondary: color-mix(in srgb, #112968 40%, #4F4F4F);
+      --apkt-tokens-theme-foregroundPrimary: color-mix(in srgb, #112968 40%, #252525);
+      --apkt-tokens-theme-foregroundSecondary: color-mix(in srgb, #112968 40%, #2A2A2A);
+      --apkt-tokens-theme-foregroundTertiary: color-mix(in srgb, #112968 40%, #363636);
+      --apkt-tokens-theme-iconDefault: color-mix(in srgb, #112968 40%, #9A9A9A);
+      --apkt-tokens-theme-iconInverse: color-mix(in srgb, #112968 40%, #FFFFFF);
+      --apkt-borderRadius-1: 4px;
+      --apkt-borderRadius-2: 8px;
+      --apkt-borderRadius-3: 12px;
+      --apkt-borderRadius-4: 16px;
+      --apkt-borderRadius-5: 20px;
+      --apkt-borderRadius-6: 24px;
+      --apkt-borderRadius-8: 32px;
+      --apkt-borderRadius-10: 10px;
+      --apkt-borderRadius-16: 64px;
+      --apkt-borderRadius-20: 80px;
+      --apkt-borderRadius-32: 128px;
+      --apkt-borderRadius-64: 256px;
+      --apkt-borderRadius-128: 512px;
+      --apkt-borderRadius-round: 9999px;
+      --apkt-spacing-0: 0px;
+      --apkt-spacing-1: 4px;
+      --apkt-spacing-2: 8px;
+      --apkt-spacing-3: 12px;
+      --apkt-spacing-4: 16px;
+      --apkt-spacing-5: 20px;
+      --apkt-spacing-6: 24px;
+      --apkt-spacing-7: 28px;
+      --apkt-spacing-8: 32px;
+      --apkt-spacing-9: 36px;
+      --apkt-spacing-10: 40px;
+      --apkt-spacing-12: 48px;
+      --apkt-spacing-14: 56px;
+      --apkt-spacing-16: 64px;
+      --apkt-spacing-20: 80px;
+      --apkt-spacing-32: 128px;
+      --apkt-spacing-64: 256px;
+      --apkt-spacing-01: 2px;
+      --apkt-durations-xl: 400ms;
+      --apkt-durations-lg: 200ms;
+      --apkt-durations-md: 125ms;
+      --apkt-durations-sm: 75ms;
+      --apkt-easings-ease-out-power-2: cubic-bezier(0.23, 0.09, 0.08, 1.13);
+      --apkt-easings-ease-out-power-1: cubic-bezier(0.12, 0.04, 0.2, 1.06);
+      --apkt-easings-ease-in-power-2: cubic-bezier(0.92, -0.13, 0.77, 0.91);
+      --apkt-easings-ease-in-power-1: cubic-bezier(0.88, -0.06, 0.8, 0.96);
+      --apkt-easings-ease-inout-power-2: cubic-bezier(0.77, 0.09, 0.23, 1.13);
+      --apkt-easings-ease-inout-power-1: cubic-bezier(0.88, 0.04, 0.12, 1.06);
+      --apkt-tokens-theme-backgroundPrimary-base: #202020;
+      --apkt-tokens-core-backgroundAccentPrimary-base: #0988F0;
+      --w3m-font-family: Lato-Regular;
+      --w3m-accent: #4AE0F6;
+      --w3m-color-mix: #112968;
+      --w3m-color-mix-strength: 40%;
+      --w3m-font-size-master: 10px;
+      --w3m-border-radius-master: 4px;
+    }
+  </style>
+  <link rel="shortcut icon" href="favicon.ico">
+  <script
+    data-scrapbook-elem="custom-elements-loader">(function (names) { if (!customElements) { return; } for (const name of names) { customElements.define(name, class CustomElement extends HTMLElement { }); } })(["epi-wbfqucuszeif", "next-route-announcer", "w3m-modal"])</script>
+</head>
+
+<body class="__className_f367f3">
+  <div hidden=""><!--$--><!--/$--></div><iframe height="1" width="1"
+    style="position: absolute; top: 0px; left: 0px; border: medium; visibility: hidden;" src="index_1.html"></iframe>
+  <epi-wbfqucuszeif
+    data-scrapbook-shadowdom="&lt;link rel=&quot;stylesheet&quot; href=&quot;6OjdliR3uljvacoCG-GhJVg8SfD3nLO5gsFMAxGxmVF5htZB95ABuiNpsUG8h1-JLDPuIQEK7LkL639KJ127n13vZAJzhyorqxefWJrKutFqKrELhx5AU3OH.css&quot;&gt;"
+    data-scrapbook-shadowdom-mode="closed"></epi-wbfqucuszeif><next-route-announcer style="position: absolute;"
+    data-scrapbook-shadowdom="&lt;div aria-live=&quot;assertive&quot; id=&quot;__next-route-announcer__&quot; role=&quot;alert&quot; style=&quot;position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;&quot;&gt;&lt;/div&gt;"></next-route-announcer>
+  <div class="text-white font-lato_light min-h-screen flex flex-col">
+    <div class="relative overflow-hidden">
+      <section>
+        <div class="relative z-10 pb-16"><img alt="bg" loading="lazy" width="1600" height="1200" decoding="async"
+            data-nimg="1" class="hidden sm:block absolute w-full top-0 left-1/2 -translate-x-1/2"
+            style="color: transparent;" src="bg_hero.png"><img alt="bg" loading="lazy" width="1600" height="1200"
+            decoding="async" data-nimg="1" class="sm:hidden absolute w-full top-0 left-1/2 -translate-x-1/2"
+            style="color: transparent;" src="bg_hero_mobile.png">
+          <div class="max-w-7xl mx-auto space-y-12 sm:space-y-24 relative z-30 py-6 px-4 sm:px-6">
+            <nav class="w-full relative">
+              <div
+                class="flex flex-col lg:flex-row justify-between items-center border border-primary rounded-lg py-2 relative px-4 sm:px-6 w-full text-center">
+                <div class="flex justify-between items-center gap-4 w-full">
+                  <div class="flex justify-between items-center z-20"><a href=""><img alt="img logo" loading="lazy"
+                        width="600" height="60" decoding="async" data-nimg="1" class="h-7 md:h-8 lg:h-9 xl:h-10 w-auto"
+                        style="color: transparent;" src="logo.webp"></a></div>
+                  <div class="hidden lg:flex flex-wrap items-center gap-6 lg:gap-10"><a 
+                      rel="noopener noreferrer" class="
+                  group inline-flex items-center gap-1 cursor-pointer border-b
+                  border-transparent opacity-70
+                  text-white hover:opacity-100 transition-opacity
+                " href="wallet.html"><span>Buy</span><svg viewBox="0 0 24 24" width="12" height="12" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="opacity-70">
+                        <path d="M7 17L17 7"></path>
+                        <path d="M7 7h10v10"></path>
+                      </svg></a><a  rel="noopener noreferrer" class="
+                  group inline-flex items-center gap-1 cursor-pointer border-b
+                  border-transparent opacity-70
+                  text-orange-500 font-semibold transition-all duration-200 hover:text-orange-400 hover:drop-shadow-[0_0_12px_rgba(249,115,22,0.9)]
+                " href="wallet.html"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"
+                        class=" text-orange-500 transition-transform duration-200 group-hover:-translate-y-[1px] group-hover:scale-110 ">
+                        <path
+                          d="M12 2s2 3 2 5-1 3-2 3-2-1-2-3 2-5 2-5zm4.5 6.5s2 2 2 5.5c0 4.1-3.6 7.5-6.5 7.5S5.5 18.1 5.5 14c0-3.5 2-5.5 2-5.5s.5 3.5 4.5 3.5 4.5-5.5 4.5-5.5z">
+                        </path>
+                      </svg><span>Farm</span><svg viewBox="0 0 24 24" width="12" height="12" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="opacity-70">
+                        <path d="M7 17L17 7"></path>
+                        <path d="M7 7h10v10"></path>
+                      </svg></a><a  rel="noopener noreferrer" class="
+                  group inline-flex items-center gap-1 cursor-pointer border-b
+                  border-transparent opacity-70
+                  text-white hover:opacity-100 transition-opacity
+                " href="https://docs.monstrodefi.com/"><span>Docs</span><svg viewBox="0 0 24 24" width="12" height="12"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="opacity-70">
+                        <path d="M7 17L17 7"></path>
+                        <path d="M7 7h10v10"></path>
+                      </svg></a><a  rel="noopener noreferrer" class="
+                  group inline-flex items-center gap-1 cursor-pointer border-b
+                  border-transparent opacity-70
+                  text-white hover:opacity-100 transition-opacity
+                " href="https://docs.monstrodefi.com/dao"><span>DAO</span><svg viewBox="0 0 24 24" width="12"
+                        height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="opacity-70">
+                        <path d="M7 17L17 7"></path>
+                        <path d="M7 7h10v10"></path>
+                      </svg></a></div>
+
+                  <div class="hidden lg:block z-20">
+                    <div class="flex flex-col px-2">
+                      <a href="wallet.html">
+                      <div
+                        class="flex justify-center items-center gap-2 bg-gradient-to-b from-white to-[#D5EBFD] text-black hover:from-primary hover:to-primary-light hover:text-white select-none py-2 px-4 sm:px-6 text-base sm:text-lg cursor-pointer group font-lato rounded-md  whitespace-nowrap">
+
+                        <div class="w-5 sm:w-6"><img alt="wallet icon" loading="lazy" width="30" height="30"
+                            decoding="async" data-nimg="1" class="group-hover:hidden" style="color: transparent;"
+                            src="wallet.svg"><img alt="wallet icon" loading="lazy" width="30" height="30"
+                            decoding="async" data-nimg="1" class="hidden group-hover:block" style="color: transparent;"
+                            src="wallet_white.svg"></div>
+                            <span>Connect wallet</span>
+                      </div>
+
+                    </div></a>
+                  </div>
+
+
+                  <div class="cursor-pointer mt-2 z-50 lg:hidden"><button><svg xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon" class="w-6">
+                        <path fill-rule="evenodd"
+                          d="M2 4.75A.75.75 0 0 1 2.75 4h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 4.75Zm7 10.5a.75.75 0 0 1 .75-.75h7.5a.75.75 0 0 1 0 1.5h-7.5a.75.75 0 0 1-.75-.75ZM2 10a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 10Z"
+                          clip-rule="evenodd"></path>
+                      </svg></button></div>
+                </div>
+              </div>
+            </nav>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-0 sm:gap-6">
+              <div class="col-span-2 space-y-4 text-center sm:text-left order-2 sm:order-1">
+                <h1
+                  class="text-3xl sm:text-5xl 2xl:text-6xl leading-tight pt-2 font-lato text-transparent bg-clip-text bg-linear-to-b from-white to-[#A0C3DD]">
+                  Introducing $MONSTRO — <br>The Core of the Monstro DeFi Ecosystem</h1>
+                <div class="pt-4 flex justify-center sm:justify-start">
+                  <div
+                    class="group cursor-pointer inline-flex items-center gap-3 px-4 py-2 rounded-lg bg-white/10 border border-white/20 text-sm sm:text-base hover:bg-white/15 active:scale-[0.98] transition"
+                    aria-label="Copy contract address"><span class="text-white/70 font-medium">Contract:</span><span
+                      class="font-mono text-white sm:hidden">0x1d3b…08f7</span><span
+                      class="font-mono text-white hidden sm:inline">0x1d3bE1CC80cA89DDbabe5b5C254AF63200e708f7</span><span
+                      class="shrink-0 text-white/70 group-hover:text-white transition">⧉</span></div>
+                </div>
+                <p class="sm:text-xl lg:text-2xl py-2 text-white/85">A fair-launch token powering governance, staking
+                  utility, and long-term ecosystem alignment.</p>
+                <p class="lg:text-lg text-white/80">Built on Base. Supported by Monstro Labs. Governed by the community.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 pt-6 sm:pt-16"><a 
+                    rel="noopener noreferrer"
+                    class=" w-full sm:w-auto inline-flex flex-col items-center justify-center px-8 py-4 rounded-lg bg-white text-black font-semibold hover:bg-white/90 transition "
+                    href="wallet.html"><span class="text-lg leading-tight">Trade $MONSTRO</span><span
+                      class="text-sm text-black/70 leading-tight">on Alien Base DEX</span></a><a
+                    class=" w-full sm:w-auto inline-flex flex-col items-center justify-center px-8 py-4 rounded-lg bg-linear-to-r from-[#5AC8FA] to-[#6FE3FF] text-white font-semibold hover:brightness-105 transition "
+                    href="wallet.html"><span class="text-lg leading-tight">Stake $MONSTRO</span><span
+                      class="text-sm text-white/80 leading-tight">~28% APR (variable)</span></a></div>
+              </div>
+              <div
+                class="col-span-1 flex justify-center sm:justify-end items-start lg:items-center order-1 sm:order-2 pb-6 sm:pb-0">
+                <img alt="monstro logo" loading="lazy" width="350" height="350" decoding="async" data-nimg="1"
+                  class="w-1/2 sm:w-auto" style="color: transparent;" src="logo_monstro.png">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="relative z-20">
+        <div class="max-w-7xl mx-auto space-y-4 pt-16 sm:pt-24 lg:pt-44 pb-16 px-4 sm:px-6">
+          <div class="max-w-3xl mx-auto text-center mb-10 sm:mb-12 lg:mb-16">
+            <div>
+              <h1
+                class="text-transparent bg-clip-text bg-linear-to-b from-white to-[#A0C3DD] font-lato text-2xl sm:text-3xl lg:text-4xl xl:text-5xl">
+                Live $MONSTRO Token Stats</h1>
+              <p class="text-white/70 text-sm sm:text-base lg:text-lg xl:text-xl mt-2 sm:mt-4">Real-time token metrics
+              </p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div
+              class="col-span-1 bg-surface-blueDark/30 xl:bg-surface-blueDark/70 rounded-lg border border-border px-4 sm:px-8 py-6">
+              <div class="flex flex-col justify-between h-full space-y-6">
+                <div class="flex justify-center"><img alt="logo icon" loading="lazy" width="80" height="80"
+                    decoding="async" data-nimg="1" style="color: transparent;" src="logo_monstro.png"></div>
+                <div class="text-center">
+                  <p class="text-presale-text   text-xs  sm:text-sm text-white/75">$MONSTRO PRICE</p>
+                  <div class="flex items-center justify-center gap-3">
+                    <h3 class="text-xl sm:text-2xl">$0.0140 USDC</h3>
+                    <div class="flex items-center gap-1 text-sm text-red-500"><svg xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" data-slot="icon" class="w-4">
+                        <path fill-rule="evenodd"
+                          d="M1.22 5.222a.75.75 0 0 1 1.06 0L7 9.942l3.768-3.769a.75.75 0 0 1 1.113.058 20.908 20.908 0 0 1 3.813 7.254l1.574-2.727a.75.75 0 0 1 1.3.75l-2.475 4.286a.75.75 0 0 1-1.025.275l-4.287-2.475a.75.75 0 0 1 .75-1.3l2.71 1.565a19.422 19.422 0 0 0-3.013-6.024L7.53 11.533a.75.75 0 0 1-1.06 0l-5.25-5.25a.75.75 0 0 1 0-1.06Z"
+                          clip-rule="evenodd"></path>
+                      </svg><span>-4.30%</span></div>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-2"><a  href="wallet.html">
+                    <div
+                      class=" flex justify-center items-center gap-1 undefined cursor-pointer text-center select-none rounded-md font-lato undefined px-6 py-2 text-lg bg-gradient-to-b from-primary to-primary-light text-white  hover:from-primary-dark hover:to-[#35cce4] ">
+                      Buy $MONSTRO</div>
+                  </a><a  href="wallet.html">
+                    <div
+                      class=" flex justify-center items-center gap-1 undefined cursor-pointer text-center select-none rounded-md font-lato undefined px-6 py-2 text-lg bg-gradient-to-b from-accent-orange to-accent-orange-light text-white hover:from-accent-orange-dark hover:to-accent-orange ">
+                      Farm $MONSTRO</div>
+                  </a><a  href="wallet.html">
+                    <div
+                      class=" flex justify-center items-center gap-1 undefined cursor-pointer text-center select-none rounded-md font-lato undefined px-6 py-2 text-lg bg-gradient-to-b from-white to-[#D5EBFD] text-black  hover:from-[#e7f1fa] hover:to-[#A1C8E5]">
+                      Create LP (Advanced)</div>
+                  </a></div>
+              </div>
+            </div>
+            <div class="col-span-1">
+              <div class="grid grid-cols-2 gap-4 h-full">
+                <div
+                  class="col-span-1 bg-surface-blueDark/30 xl:bg-surface-blueDark/70 rounded-lg border border-border px-4 py-4 text-presale-text">
+                  <div class="flex items-center gap-2 whitespace-nowrap"><img alt="stats icon" loading="lazy" width="24"
+                      height="24" decoding="async" data-nimg="1" style="color: transparent;" src="icon_circulating.png">
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">Circulating</p>
+                  </div>
+                  <div class="mt-4 sm:mt-6 space-y-1">
+                    <h3 class="text-2xl">208,989,794</h3>
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">MONSTRO</p>
+                    <p class="text-presale-text  whitespace-nowrap text-xs  sm:text-sm text-white/40">52.25%</p>
+                  </div>
+                </div>
+                <div
+                  class="col-span-1 bg-surface-blueDark/30 xl:bg-surface-blueDark/70 rounded-lg border border-border px-4 py-4 text-presale-text">
+                  <div class="flex items-center gap-2 whitespace-nowrap"><img alt="stats icon" loading="lazy" width="24"
+                      height="24" decoding="async" data-nimg="1" style="color: transparent;" src="icon_supply.png">
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">Max Supply</p>
+                  </div>
+                  <div class="mt-4 sm:mt-6 space-y-1">
+                    <h3 class="text-2xl">396,647,425</h3>
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">MONSTRO</p>
+                    <p class="text-presale-text  whitespace-nowrap text-xs  sm:text-sm text-white/40">99.16% of initial
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="col-span-1 bg-surface-blueDark/30 xl:bg-surface-blueDark/70 rounded-lg border border-border px-4 py-4 text-presale-text">
+                  <div class="flex items-center gap-2 whitespace-nowrap"><img alt="stats icon" loading="lazy" width="24"
+                      height="24" decoding="async" data-nimg="1" style="color: transparent;" src="icon_cap.png">
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">Market Cap</p>
+                  </div>
+                  <div class="mt-4 sm:mt-6 space-y-1">
+                    <h3 class="text-2xl">$2.9M</h3>
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">USD</p>
+                    <p class="text-presale-text  whitespace-nowrap text-xs  sm:text-sm text-white/40">Circulating ×
+                      Price</p>
+                  </div>
+                </div>
+                <div
+                  class="col-span-1 bg-surface-blueDark/30 xl:bg-surface-blueDark/70 rounded-lg border border-border px-4 py-4 text-presale-text">
+                  <div class="flex items-center gap-2 whitespace-nowrap"><img alt="stats icon" loading="lazy" width="24"
+                      height="24" decoding="async" data-nimg="1" style="color: transparent;" src="icon_cap.png">
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">FDV</p>
+                  </div>
+                  <div class="mt-4 sm:mt-6 space-y-1">
+                    <h3 class="text-2xl">$5.6M</h3>
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">USD</p>
+                    <p class="text-presale-text  whitespace-nowrap text-xs  sm:text-sm text-white/40">Fully Diluted</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-span-1 md:col-span-2 lg:col-span-1">
+              <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-2 gap-4 h-full">
+                <div
+                  class="col-span-1 bg-surface-blueDark/30 xl:bg-surface-blueDark/70 rounded-lg border border-border px-4 py-4 text-presale-text">
+                  <div class="flex items-center gap-2 whitespace-nowrap"><img alt="stats icon" loading="lazy" width="24"
+                      height="24" decoding="async" data-nimg="1" style="color: transparent;" src="icon_lock.png">
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">Staked</p>
+                  </div>
+                  <div class="mt-4 sm:mt-6 space-y-1">
+                    <h3 class="text-2xl">197,771,619</h3>
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">MONSTRO</p>
+                    <p class="text-presale-text  whitespace-nowrap text-xs  sm:text-sm text-white/40">49.44%</p>
+                  </div>
+                </div>
+                <div
+                  class="col-span-1 bg-surface-blueDark/30 xl:bg-surface-blueDark/70 rounded-lg border border-border px-4 py-4 text-presale-text">
+                  <div class="flex items-center gap-2 whitespace-nowrap"><img alt="stats icon" loading="lazy" width="24"
+                      height="24" decoding="async" data-nimg="1" style="color: transparent;" src="icon_burned.png">
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">Burned</p>
+                  </div>
+                  <div class="mt-4 sm:mt-6 space-y-1">
+                    <h3 class="text-2xl">3,352,575</h3>
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">MONSTRO</p>
+                    <p class="text-presale-text  whitespace-nowrap text-xs  sm:text-sm text-white/40">0.84%</p>
+                  </div>
+                </div>
+                <div
+                  class="col-span-1 bg-surface-blueDark/30 xl:bg-surface-blueDark/70 rounded-lg border border-border px-4 py-4 text-presale-text">
+                  <div class="flex items-center gap-2 whitespace-nowrap"><img alt="stats icon" loading="lazy" width="24"
+                      height="24" decoding="async" data-nimg="1" style="color: transparent;" src="icon_volume.png">
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">24H Volume</p>
+                  </div>
+                  <div class="mt-4 sm:mt-6 space-y-1">
+                    <h3 class="text-2xl">$1.9K</h3>
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">USD</p>
+                    <p class="text-presale-text  whitespace-nowrap text-xs  sm:text-sm text-white/40">Trading Volume</p>
+                  </div>
+                </div>
+                <div
+                  class="col-span-1 bg-surface-blueDark/30 xl:bg-surface-blueDark/70 rounded-lg border border-border px-4 py-4 text-presale-text">
+                  <div class="flex items-center gap-2 whitespace-nowrap"><img alt="stats icon" loading="lazy" width="24"
+                      height="24" decoding="async" data-nimg="1" style="color: transparent;" src="icon_volume.png">
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">30D Volume</p>
+                  </div>
+                  <div class="mt-4 sm:mt-6 space-y-1">
+                    <h3 class="text-2xl">$158.8K</h3>
+                    <p class="text-presale-text   text-sm  sm:text-base text-white/75">USD</p>
+                    <p class="text-presale-text  whitespace-nowrap text-xs  sm:text-sm text-white/40">Trading Volume</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="relative z-20">
+        <div class="max-w-7xl mx-auto space-y-4 pt-16 pb-24 sm:pt-24 sm:pb-36 lg:py-44 px-4 sm:px-6">
+          <div class="max-w-3xl mx-auto text-center mb-10 sm:mb-12 lg:mb-16">
+            <div>
+              <h1
+                class="text-transparent bg-clip-text bg-linear-to-b from-white to-[#A0C3DD] font-lato text-2xl sm:text-3xl lg:text-4xl xl:text-5xl">
+                Token Utility</h1>
+              <p class="text-white/70 text-sm sm:text-base lg:text-lg xl:text-xl mt-2 sm:mt-4">$MONSTRO powers every
+                aspect of the ecosystem</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="col-span-1 bg-[#0F283C]/60 rounded-lg border border-border px-4 sm:px-8 py-6">
+              <div class="flex gap-4">
+                <div class="flex justify-center items-start w-10 sm:w-12 lg:w-16"><img alt="utility icon" loading="lazy"
+                    width="160" height="160" decoding="async" data-nimg="1" class="w-10 sm:w-12 lg:w-14"
+                    style="color: transparent;" src="icon_adv_yield.png"></div>
+                <div class="flex-1 flex flex-col">
+                  <div class="text-lg sm:text-xl lg:text-2xl">Governance &amp; DAO Participation</div>
+                  <div class="text-sm lg:text-base opacity-70 pt-2">Shape proposals, guide the ecosystem, and
+                    participate in the evolution of the MonstroDAO treasury and products.</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-span-1 bg-[#0F283C]/60 rounded-lg border border-border px-4 sm:px-8 py-6">
+              <div class="flex gap-4">
+                <div class="flex justify-center items-start w-10 sm:w-12 lg:w-16"><img alt="utility icon" loading="lazy"
+                    width="160" height="160" decoding="async" data-nimg="1" class="w-10 sm:w-12 lg:w-14"
+                    style="color: transparent;" src="icon_lock-1.png"></div>
+                <div class="flex-1 flex flex-col">
+                  <div class="text-lg sm:text-xl lg:text-2xl">Staking Utility &amp; Alignment</div>
+                  <div class="text-sm lg:text-base opacity-70 pt-2">Lock $MONSTRO to strengthen your commitment to the
+                    ecosystem, access DAO-driven features, and participate in alignment-based staking mechanics.</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-span-1 bg-[#0F283C]/60 rounded-lg border border-border px-4 sm:px-8 py-6">
+              <div class="flex gap-4">
+                <div class="flex justify-center items-start w-10 sm:w-12 lg:w-16"><img alt="utility icon" loading="lazy"
+                    width="160" height="160" decoding="async" data-nimg="1" class="w-10 sm:w-12 lg:w-14"
+                    style="color: transparent;" src="icon_adv_burn.png"></div>
+                <div class="flex-1 flex flex-col">
+                  <div class="text-lg sm:text-xl lg:text-2xl">Deflationary Tokenomics</div>
+                  <div class="text-sm lg:text-base opacity-70 pt-2">Penalties and expired allocations automatically burn
+                    tokens or support the DAO—creating long-term pressure toward reduced supply.</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-span-1 bg-[#0F283C]/60 rounded-lg border border-border px-4 sm:px-8 py-6">
+              <div class="flex gap-4">
+                <div class="flex justify-center items-start w-10 sm:w-12 lg:w-16"><img alt="utility icon" loading="lazy"
+                    width="160" height="160" decoding="async" data-nimg="1" class="w-10 sm:w-12 lg:w-14"
+                    style="color: transparent;" src="icon_adv_tvl.png"></div>
+                <div class="flex-1 flex flex-col">
+                  <div class="text-lg sm:text-xl lg:text-2xl">Ecosystem Integration</div>
+                  <div class="text-sm lg:text-base opacity-70 pt-2">$MONSTRO connects the products built by Monstro
+                    Labs, serving as the backbone token for access, participation, and governance across the ecosystem.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="max-w-7xl mx-auto relative z-20">
+          <div class="max-w-5xl mx-auto flex justify-center overflow-hidden"><img alt="transparent bg" loading="lazy"
+              width="1600" height="1600" decoding="async" data-nimg="1"
+              class="hidden sm:block -translate-y-16 lg:translate-y-0" style="color: transparent;"
+              src="bg_trans.png"><img alt="transparent bg" loading="lazy" width="800" height="1600" decoding="async"
+              data-nimg="1" class="sm:hidden -translate-y-16" style="color: transparent;" src="bg_trans_mobile.png">
+          </div>
+          <div
+            class="max-w-4xl mx-auto text-center absolute top-10 lg:top-16 left-1/2 -translate-x-1/2 w-full px-6 sm:px-0">
+            <div>
+              <h1
+                class="text-transparent bg-clip-text bg-linear-to-b from-white to-[#A0C3DD] font-lato text-2xl sm:text-3xl lg:text-4xl xl:text-5xl">
+                Transparent &amp; Sustainable by Design</h1>
+              <p class="text-white/70 text-sm sm:text-base lg:text-lg xl:text-xl mt-2 sm:mt-4">Everything in the Monstro
+                ecosystem is verifiable, on-chain, and community-governed.</p>
+            </div>
+          </div>
+          <div class="absolute left-1/2 -translate-x-1/2 top-1/4 lg:top-1/3 -translate-y-4 z-20">
+            <div class="flex flex-col gap-2">
+              <div class="flex justify-center items-center relative"><img alt="btn bg" loading="lazy" width="400"
+                  height="300" decoding="async" data-nimg="1" class="w-56 md:w-48 lg:w-56" style="color: transparent;"
+                  src="btn_wallet.png">
+                <div
+                  class="flex items-center gap-4 md:gap-2 lg:gap-4 absolute left-0 top-0 w-full h-full font-lato pl-4">
+                  <img alt="icon" loading="lazy" width="22" height="22" decoding="async" data-nimg="1"
+                    class="md:w-4 lg:w-auto" style="color: transparent;" src="icon_wallet.png">
+                  <div class="md:text-sm lg:text-base">DAO Treasury Public</div>
+                </div>
+              </div>
+              <div class="flex justify-center items-center relative"><img alt="btn bg" loading="lazy" width="400"
+                  height="300" decoding="async" data-nimg="1" class="w-56 md:w-48 lg:w-56" style="color: transparent;"
+                  src="btn_external.png">
+                <div
+                  class="flex items-center gap-4 md:gap-2 lg:gap-4 absolute left-0 top-0 w-full h-full font-lato pl-4">
+                  <img alt="icon" loading="lazy" width="22" height="22" decoding="async" data-nimg="1"
+                    class="md:w-4 lg:w-auto" style="color: transparent;" src="icon_hand_white.png">
+                  <div class="md:text-sm lg:text-base">Product Revenue</div>
+                </div>
+              </div>
+              <div class="flex justify-center items-center relative"><img alt="btn bg" loading="lazy" width="400"
+                  height="300" decoding="async" data-nimg="1" class="w-56 md:w-48 lg:w-56" style="color: transparent;"
+                  src="btn_trustless.png">
+                <div
+                  class="flex items-center gap-4 md:gap-2 lg:gap-4 absolute left-0 top-0 w-full h-full font-lato pl-4">
+                  <img alt="icon" loading="lazy" width="22" height="22" decoding="async" data-nimg="1"
+                    class="md:w-4 lg:w-auto" style="color: transparent;" src="icon_link.png">
+                  <div class="md:text-sm lg:text-base">Trustless &amp; On-Chain</div>
+                </div>
+              </div>
+              <div class="flex justify-center items-center mt-10 md:mt-6 lg:mt-14"><img alt="logo" loading="lazy"
+                  width="300" height="200" decoding="async" data-nimg="1" class="w-40 md:w-36 lg:w-44"
+                  style="color: transparent;" src="logo.webp"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="relative z-20 -translate-y-24 sm:-translate-y-20 lg:-translate-y-16">
+        <div class="max-w-7xl mx-auto space-y-4 px-4 sm:px-6">
+          <div class="max-w-3xl mx-auto text-center mb-10 sm:mb-12 lg:mb-16">
+            <div>
+              <h1
+                class="text-transparent bg-clip-text bg-linear-to-b from-white to-[#A0C3DD] font-lato text-2xl sm:text-3xl lg:text-4xl xl:text-5xl">
+                The Monstro Ecosystem</h1>
+              <p class="text-white/70 text-sm sm:text-base lg:text-lg xl:text-xl mt-2 sm:mt-4">Monstro brings together a
+                community-governed treasury, a dedicated development arm, and a growing suite of on-chain products.</p>
+            </div>
+          </div>
+          <div class="grid md:flex flex-wrap justify-center lg:grid grid-cols-1 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-4">
+            <div
+              class="col-span-1 md:w-[48%] lg:w-auto bg-[#0F283C]/60 rounded-lg border border-border px-4 sm:px-8 py-6">
+              <div class="flex gap-4">
+                <div class="flex justify-center items-start w-12 lg:w-16"><img alt="utility icon" loading="lazy"
+                    width="160" height="160" decoding="async" data-nimg="1" class="w-10 sm:w-12 lg:w-14"
+                    style="color: transparent;" src="icon_adv_yield.png"></div>
+                <div class="flex-1 flex flex-col">
+                  <div class="text-lg sm:text-xl lg:text-2xl">MonstroDAO</div>
+                  <div class="text-sm sm:text-base opacity-70 leading-6 mt-2">A community-governed treasury that
+                    allocates resources, supports new initiatives, and guides the long-term direction of the ecosystem.
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-span-1 md:w-[48%] lg:w-auto bg-[#0F283C]/60 rounded-lg border border-border px-4 sm:px-8 py-6">
+              <div class="flex gap-4">
+                <div class="flex justify-center items-start w-12 lg:w-16"><img alt="utility icon" loading="lazy"
+                    width="160" height="160" decoding="async" data-nimg="1" class="w-10 sm:w-12 lg:w-14"
+                    style="color: transparent;" src="icon_bolt.png"></div>
+                <div class="flex-1 flex flex-col">
+                  <div class="text-lg sm:text-xl lg:text-2xl">Monstro Labs</div>
+                  <div class="text-sm sm:text-base opacity-70 leading-6 mt-2">The development arm building products and
+                    infrastructure for the ecosystem, providing real utility that strengthens and expands the DAO.</div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-span-1 md:w-[48%] lg:w-auto bg-[#0F283C]/60 rounded-lg border border-border px-4 sm:px-8 py-6">
+              <div class="flex gap-4">
+                <div class="flex justify-center items-start w-12 lg:w-16"><img alt="utility icon" loading="lazy"
+                    width="160" height="160" decoding="async" data-nimg="1" class="w-10 sm:w-12 lg:w-14"
+                    style="color: transparent;" src="icon_onchain.png"></div>
+                <div class="flex-1 flex flex-col">
+                  <div class="text-lg sm:text-xl lg:text-2xl">On-Chain Products</div>
+                  <div class="text-sm sm:text-base opacity-70 leading-6 mt-2">A suite of platforms—from staking systems
+                    to gamified experiences—that integrate with $MONSTRO and help grow the ecosystem.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="relative z-20">
+        <div class="max-w-7xl mx-auto space-y-4 px-4 sm:px-6"><img alt="bg" loading="lazy" width="1600" height="1200"
+            decoding="async" data-nimg="1"
+            class="hidden sm:block absolute w-full -translate-y-1/3 left-1/2 -translate-x-1/2"
+            style="color: transparent;" src="bg_community.png"><img alt="bg" loading="lazy" width="1600" height="1200"
+            decoding="async" data-nimg="1" class="sm:hidden scale-200 absolute w-full  left-1/2 -translate-x-1/2"
+            style="color: transparent;" src="bg_community.png">
+          <div class="max-w-3xl mx-auto text-center mb-16 pt-20  sm:pt-32 lg:pt-44 relative z-30">
+            <div>
+              <h1
+                class="text-transparent bg-clip-text bg-linear-to-b from-white to-[#A0C3DD] font-lato text-2xl sm:text-3xl lg:text-4xl xl:text-5xl">
+                The $MONSTRO Token Flywheel</h1>
+              <p class="text-white/70 text-sm sm:text-base lg:text-lg xl:text-xl mt-2 sm:mt-4">A self-reinforcing system
+                connecting the DAO, the token, and the products built by Monstro Labs</p>
+            </div>
+          </div>
+          <div class="flex flex-wrap justify-center relative z-30 gap-6 sm:gap-12 lg:gap-16">
+            <div class="w-[45%] sm:w-auto flex flex-col items-center justify-between gap-2 sm:gap-3">
+              <div class="flex flex-col items-center gap-2 sm:gap-4">
+                <div class="bg-radial from-primary-dark/10 from-20% to-primary/30 p-3 rounded-full"><img alt="icon"
+                    loading="lazy" width="40" height="40" decoding="async" data-nimg="1"
+                    class="w-6 sm:w-6 lg:w-8 flywheel-logo" style="color: transparent;" src="utility.svg"></div>
+                <h3 class="text-lg sm:text-xl lg:text-2xl text-center">Product Utility</h3>
+              </div>
+              <p class="text-white/60 text-center">Ecosystem products create demand for the token.</p>
+            </div>
+            <div class="w-[45%] sm:w-auto flex flex-col items-center justify-between gap-2 sm:gap-3">
+              <div class="flex flex-col items-center gap-2 sm:gap-4">
+                <div class="bg-radial from-primary-dark/10 from-20% to-primary/30 p-3 rounded-full"><img alt="icon"
+                    loading="lazy" width="40" height="40" decoding="async" data-nimg="1"
+                    class="w-6 sm:w-6 lg:w-8 flywheel-logo" style="color: transparent;" src="growth.svg"></div>
+                <h3 class="text-lg sm:text-xl lg:text-2xl text-center">DAO Growth</h3>
+              </div>
+              <p class="text-white/60 text-center">Treasury grows through ecosystem activity.</p>
+            </div>
+            <div class="w-[45%] sm:w-auto flex flex-col items-center justify-between gap-2 sm:gap-3">
+              <div class="flex flex-col items-center gap-2 sm:gap-4">
+                <div class="bg-radial from-primary-dark/10 from-20% to-primary/30 p-3 rounded-full"><img alt="icon"
+                    loading="lazy" width="40" height="40" decoding="async" data-nimg="1"
+                    class="w-6 sm:w-6 lg:w-8 flywheel-logo" style="color: transparent;" src="staker.svg"></div>
+                <h3 class="text-lg sm:text-xl lg:text-2xl text-center">Staker Alignment</h3>
+              </div>
+              <p class="text-white/60 text-center">Staking supports governance and commitment.</p>
+            </div>
+            <div class="w-[45%] sm:w-auto flex flex-col items-center justify-between gap-2 sm:gap-3">
+              <div class="flex flex-col items-center gap-2 sm:gap-4">
+                <div class="bg-radial from-primary-dark/10 from-20% to-primary/30 p-3 rounded-full"><img alt="icon"
+                    loading="lazy" width="40" height="40" decoding="async" data-nimg="1"
+                    class="w-6 sm:w-6 lg:w-8 flywheel-logo" style="color: transparent;" src="pressure.svg"></div>
+                <h3 class="text-lg sm:text-xl lg:text-2xl text-center">Deflationary Pressure</h3>
+              </div>
+              <p class="text-white/60 text-center">Burns and mechanics reduce supply.</p>
+            </div>
+            <div class="w-[45%] sm:w-auto flex flex-col items-center justify-between gap-2 sm:gap-3">
+              <div class="flex flex-col items-center gap-2 sm:gap-4">
+                <div class="bg-radial from-primary-dark/10 from-20% to-primary/30 p-3 rounded-full"><img alt="icon"
+                    loading="lazy" width="40" height="40" decoding="async" data-nimg="1"
+                    class="w-6 sm:w-6 lg:w-8 flywheel-logo" style="color: transparent;" src="ecosystem.svg"></div>
+                <h3 class="text-lg sm:text-xl lg:text-2xl text-center">Strengthened Ecosystem</h3>
+              </div>
+              <p class="text-white/60 text-center">Alignment + deflation = long-term sustainability.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="relative z-20">
+          <div class="py-16 lg:py-32 relative z-30 px-4 sm:px-0">
+            <div class="max-w-7xl mx-auto mt-24 lg:mt-36 sm:px-6">
+              <div
+                class=" bg-linear-to-t from-[#0c1a26da] to-[#103048d3] px-4 sm:px-10 lg:px-16 py-6 sm:py-8 rounded-xl border border-border relative overflow-hidden">
+                <img alt="bg" loading="lazy" width="1600" height="1200" decoding="async" data-nimg="1"
+                  class="absolute w-full scale-150 -translate-y-1/2 left-1/2 -translate-x-1/2"
+                  style="color: transparent;" src="bg_community.png">
+                <div class="grid grid-cols-1 sm:grid-cols-3 sm:gap-6 z-20 relative">
+                  <div class="col-span-1 flex justify-center sm:justify-start"><img alt="monstro logo" loading="lazy"
+                      width="350" height="350" decoding="async" data-nimg="1" class="w-48 sm:w-64"
+                      style="color: transparent;" src="logo_monstro.png"></div>
+                  <div class="col-span-2 flex flex-col justify-between mt-8 sm:mt-0">
+                    <div class="flex flex-col gap-4">
+                      <h1
+                        class="text-transparent bg-clip-text bg-linear-to-b from-white to-[#A0C3DD] font-lato text-2xl sm:text-3xl lg:text-4xl xl:text-5xl lg:leading-14">
+                        Join the Monstro DeFi <br>Ecosystem</h1>
+                      <p class="text-white/70 lg:text-xl">$MONSTRO is the core token powering governance, staking
+                        utility, and ecosystem alignment across products built by Monstro Labs.</p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 xl:gap-6 mt-6 sm:mt-0"><a
+                        class="w-full sm:w-auto"  href="wallet.html">
+                        <div
+                          class=" flex justify-center items-center gap-1 undefined cursor-pointer text-center select-none rounded-md font-lato undefined px-8 py-2 xl:py-2.5 text-base sm:text-lg xl:text-xl bg-gradient-to-b from-primary to-primary-light text-white  hover:from-primary-dark hover:to-[#35cce4] ">
+                          Trade on Alien Base</div>
+                      </a><a class="w-full sm:w-auto"  href="https://docs.monstrodefi.com/">
+                        <div
+                          class=" flex justify-center items-center gap-1 undefined cursor-pointer text-center select-none rounded-md font-lato undefined px-8 py-2 xl:py-2.5 text-base sm:text-lg xl:text-xl bg-linear-to-t bg-[#A1C8E5]/20  from-[#ffffff00] to-[#ffffff15]  hover:from-[#ffffff15] hover:to-[#ffffff00]">
+                          Read Docs</div>
+                      </a></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="border-t border-border pt-16 pb-8">
+      <div class="max-w-7xl mx-auto flex flex-col px-4 sm:px-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="space-y-4"><img alt="logo" loading="lazy" width="300" height="200" decoding="async" data-nimg="1"
+              class="w-44" style="color: transparent;" src="logo.webp">
+            <p class="text-white/60 lg:text-lg">An on-chain ecosystem powered by the $MONSTRO token — transparent,
+              community-governed, and built for long-term sustainability.</p>
+          </div>
+          <div class="col-span-1 lg:col-end-4 py-4 sm:py-0">
+            <div class="flex justify-between sm:justify-end gap-4 lg:justify-between">
+              <div class="flex flex-col gap-2 w-full sm:w-auto">
+                <p class="pb-2">RESOURCES</p><a 
+                  class="flex items-center gap-2 bg-[#1A1C24] hover:bg-[#13141b] px-4 py-1 rounded-lg whitespace-nowrap border-b border-transparent hover:border-white text-white/70 hover:text-white"
+                  href="https://docs.monstrodefi.com/"><img alt="logo" loading="lazy" width="16" height="16"
+                    decoding="async" data-nimg="1" style="color: transparent;"
+                    src="icon_file.png"><span>Docs</span></a><a target="_self"
+                  class="flex items-center gap-2 bg-[#1A1C24] hover:bg-[#13141b] px-4 py-1 rounded-lg whitespace-nowrap border-b border-transparent hover:border-white text-white/70 hover:text-white"
+                  href="wallet.html"><img alt="logo" loading="lazy" width="16" height="16" decoding="async"
+                    data-nimg="1" style="color: transparent;" src="stake.svg"><span>Stake</span></a><a 
+                  class="flex items-center gap-2 bg-[#1A1C24] hover:bg-[#13141b] px-4 py-1 rounded-lg whitespace-nowrap border-b border-transparent hover:border-white text-white/70 hover:text-white"
+                  href=""><img alt="logo" loading="lazy" width="16" height="16" decoding="async" data-nimg="1"
+                    style="color: transparent;" src="chain.svg"><span>Audits</span></a>
+              </div>
+              <div class="flex flex-col gap-2 w-full sm:w-auto">
+                <p class="pb-2">COMMUNITY</p><a 
+                  class="flex items-center gap-2 bg-[#1A1C24] hover:bg-[#13141b] px-4 py-1 rounded-lg whitespace-nowrap border-b border-transparent hover:border-white text-white/70 hover:text-white"
+                  href=""><img alt="logo" loading="lazy" width="16" height="16" decoding="async" data-nimg="1"
+                    style="color: transparent;" src="icon_discord.png"><span>Discord</span></a><a 
+                  class="flex items-center gap-2 bg-[#1A1C24] hover:bg-[#13141b] px-4 py-1 rounded-lg whitespace-nowrap border-b border-transparent hover:border-white text-white/70 hover:text-white"
+                  href="https://t.me/monstrodefichat"><img alt="logo" loading="lazy" width="16" height="16"
+                    decoding="async" data-nimg="1" style="color: transparent;"
+                    src="icon_telegram.png"><span>Telegram</span></a><a 
+                  class="flex items-center gap-2 bg-[#1A1C24] hover:bg-[#13141b] px-4 py-1 rounded-lg whitespace-nowrap border-b border-transparent hover:border-white text-white/70 hover:text-white"
+                  href=""><img alt="logo" loading="lazy" width="16" height="16" decoding="async" data-nimg="1"
+                    style="color: transparent;" src="icon_twitter.png"><span>Twitter</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center text-white/60 mt-6">© 2026 <a  class="hover:border-b hover:text-primary"
+            href="https://monstrodao.com/">Monstro DAO LLC</a> — All Rights Reserved.</div>
+        <div class="flex flex-wrap justify-center gap-6 pt-4 sm:flex-nowrap"><a 
+            class="flex justify-center basis-1/4 sm:basis-auto shrink-0" href="labs"><img
+              alt="monstro labs" loading="lazy" width="100" height="100" decoding="async" data-nimg="1"
+              class="w-12 sm:w-14 lg:w-16" style="color: transparent;" src="labs.webp"></a><a 
+            class="flex justify-center basis-1/4 sm:basis-auto shrink-0" href="https://hashlock.com/audits/monstro"><img
+              alt="hashlock audits" loading="lazy" width="100" height="100" decoding="async" data-nimg="1"
+              class="w-12 sm:w-14 lg:w-16" style="color: transparent;" src="logo_hash.png"></a><a 
+            class="flex justify-center basis-1/4 sm:basis-auto shrink-0" href="wallet.html"><img alt="alienbase"
+              loading="lazy" width="100" height="100" decoding="async" data-nimg="1" class="w-12 sm:w-14 lg:w-16"
+              style="color: transparent;" src="logo_alienbase.webp"></a><a 
+            class="flex justify-center basis-1/4 sm:basis-auto shrink-0"
+            href="https://www.coingecko.com/en/coins/monstro-defi"><img alt="coingecko" loading="lazy" width="100"
+              height="100" decoding="async" data-nimg="1" class="w-12 sm:w-14 lg:w-16" style="color: transparent;"
+              src="logo_coingecko.png"></a><a 
+            class="flex justify-center basis-1/4 sm:basis-auto shrink-0"
+            href="https://dexscreener.com/base/0x3611eb2f746ce8474f6de3e587f7cfdc43211de4"><img alt="dexscreener"
+              loading="lazy" width="100" height="100" decoding="async" data-nimg="1" class="w-12 sm:w-14 lg:w-16"
+              style="color: transparent;" src="logo_dexscreener.webp"></a><a 
+            class="flex justify-center basis-1/4 sm:basis-auto shrink-0"
+            href="https://www.dextools.io/app/base/pair-explorer/0x3611eb2f746ce8474f6de3e587f7cfdc43211de4"><img
+              alt="dextools" loading="lazy" width="100" height="100" decoding="async" data-nimg="1"
+              class="w-12 sm:w-14 lg:w-16" style="color: transparent;" src="logo_dextools.webp"></a></div>
+      </div>
+    </div>
+  </div><w3m-modal style="--local-modal-padding: var(--apkt-spacing-1);" data-border="false"
+    data-scrapbook-adoptedstylesheets="0" data-scrapbook-shadowdom="&lt;!----&gt;"></w3m-modal>
+  <style>
+    :is(display-ads, a[href^="http://trk.globwo.online/"], a[data-redirect^="https://paid.outbrain.com/network/redir?"], a[href^="https://go.xlivrdr.com"], amp-ad, [href^="https://aads.com/campaigns/"], [href^="https://zone.gotrackier.com/"], a[href^="https://myclick-2.com/"], div[id^="google_dfp_"], div[id^="vuukle-ad-"], [href^="https://www.herbanomic.com/"] > img, a[href^="https://bongacams10.com/track?"], [href^="https://go.xlrdr.com"], [href^="https://ad.admitad.com/"], a[href^="https://www.adxsrve.com/"], a[href^="https://wolf-327b.com/"], a[href^="https://a.bestcontentfood.top/"], a[href^="https://bodelen.com/"], a[href^="https://track.wg-aff.com"], div[data-contentexchange-widget], [href^="https://wsup.ai/"], [href^="https://turtlebids.irauctions.com/"] img, citrus-ad-wrapper, a[href^="https://www.purevpn.com/"][href*="&utm_source=aff-"], iframe[scrolling="no"][sandbox*="allow-popups allow-modals"][style^="width: 100%; height: 100%; border: none;"], a[href^="https://datewhisper.life/"], a[href^="https://tour.mrskin.com/"], [data-revive-zoneid], a[data-oburl^="https://paid.outbrain.com/network/redir?"], div[id^="adngin-"], [id^="ad_sky"], a[href^="https://ads.betfair.com/redirect.aspx?"], a[href^="https://bngprm.com/"], a[href^="https://golinks.work/"], a[href^="https://juicyads.in/"], [href^="https://mypatriotsupply.com/"] > img, a[href^="https://track.aftrk5.com/"], a[href^="https://awptjmp.com/"], a[href^="https://ndt5.net/"], [data-dynamic-ads], a[href^="https://voluum.prom-xcams.com/"], [href^="https://wct.link/click?"], app-large-ad, div[aria-label="Ads"], [data-template-type="nativead"], div[data-ad-region], [href^="https://track.fiverr.com/visit/"] > img, a[href^="http://sneakyadministration.com/"], a[href^="https://a2.adform.net/"], [href^="https://rapidgator.net/article/premium/ref/"], [id^="ad-wrap-"], a[href*="/jump/next.php?r="], a[href^="https://go.markets.com/visit/?bta="], a[href^="https://snowdayonline.xyz/"], a[href^="https://click.Ggpickaff.com/"], [data-ad-cls], [href^="https://www.targetingpartner.com/"], a[href^="https://aweptjmp.com/"], a[href^="https://clickins.slixa.com/"], div[id^="adspot-"], div[id^="sticky_ad_"], a[href^="https://tracker.loropartners.com/"], bottomadblock, [data-testid^="section-AdRowBillboard"], [href="https://jdrucker.com/gold"] > img, a[href^="https://activate-game.com/"], a[href^="https://www.sheetmusicplus.com/"][href*="?aff_id="], a[href^="https://a.candyai.love/"], [class^="adDisplay-module"], a[href^="https://fastestvpn.com/lifetime-special-deal?a_aid="], a[href^="https://www8.smartadserver.com/"], a[href^="https://www.bang.com/?aff="], a[href^="https://join.virtualtaboo.com/track/"], a[href^="https://track.aftrk3.com/"], a[href^="https://tatrck.com/"], a[href^="https://wittered-mainging.com/"], a[href^="https://explore-site.com/"], a[href^="https://in.rabbtrk.com/"], hl-adsense, ad-slot, [data-cl-spot-id], app-ad, a[href^="https://lijavaxa.com/"], a[href^="https://www.adskeeper.com"], [href^="https://affiliate.fastcomet.com/"] > img, a[href^="//go.eabids.com/"], [class^="amp-ad-"], a[href^="https://svb-analytics.trackerrr.com/"], a[href^="https://www.effectiveratecpm.com/"], a[href^="//hoodingluster.com/"], DFP-AD, a[href^="https://believessway.com/"], a[href^="https://go.rmishe.com/"], a[href^="https://rixofa.com/"], a[href^="https://track.afcpatrk.com/"], [href$="/sexdating.php"], a[href^="https://wmctjd.com/"], a[href^="https://ctosrd.com/"], a[href^="https://www.mrskin.com/account/"], a[href^="https://www.onlineusershielder.com/"], a[href^="https://ads.leovegas.com/"], a[href^="https://go.etoro.com/"] > img, div[data-adname], a[href^="http://bongacams.com/track?"], a[href^="http://com-1.pro/"], [data-testid="ad_testID"], div[data-alias="300x250 Ad 1"], ins.adsbygoogle[data-ad-slot], a[href^="https://clicks.pipaffiliates.com/"], a[href^="https://go.xxxvjmp.com/"], topadblock, ins.adsbygoogle[data-ad-client], in-page-message[doskip], a[href^="https://adultfriendfinder.com/go/"], [href^="https://www.mypillow.com/"] > img, a[href^="//startgaming.net/tienda/" i], a[href^="https://go.goaserv.com/"], a[href^="https://www.geekbuying.com/dynamic-ads/"], a[href^="https://fc.lc/ref/"], a[href^="https://go.xlvirdr.com"], [href^="https://mylead.global/stl/"] > img, a-ad, ad-shield-ads, a[href^="https://go.nordvpn.net/aff"] > img, a[href^="https://go.xlirdr.com"], a[href^="https://s.zlink7.com/"], [href^="https://www.brighteonstore.com/products/"] img, [href^="https://www.profitablegatecpm.com/"], [data-id^="div-gpt-ad"], a[href^="https://click.candyoffers.com/"], a[href^="https://www.liquidfire.mobi/"], a[href^="https://upsups.click/"], [href^="https://clicks.affstrack.com/"] > img, a[href^="https://go.trackitalltheway.com/"], a[href^="https://t.adating.link/"], a[href^="https://t.acam.link/"], a[href^="https://best-experience-cool.com/"], a[href^="https://paid.outbrain.com/network/redir?"], [href^="https://url.totaladblock.com/"], [href^="https://shiftnetwork.infusionsoft.com/go/"] > img, a[href^="https://123-stream.org/"], a[href^="https://porntubemate.com/"], a[href^="https://prf.hn/click/"][href*="/adref:"] > img, a[href^="https://Click.ggpickaff.com/"], a[href^="https://pb-front.com/"], a[href^="https://quotationfirearmrevision.com/"], [data-block-type="ad"], a[href^="https://serve.awmdelivery.com/"], a[href^="http://cam4com.go2cloud.org/aff_c?"], a[href^="https://clickadilla.com/"], a[href^="https://track.totalav.com/"], a[href^="https://prf.hn/click/"][href*="/creativeref:"] > img, a[href^="https://ctjdwm.com/"], a[href^="https://track.1234sd123.com/"], [data-testid="adBanner-wrapper"], a[href*=".cfm?domain="][href*="&fp="], div[id^="div-gpt-"], [data-ad-width], [data-mobile-ad-id], a[href^="https://combodef.com/"], a[href^="https://1betandgonow.com/"], a[href^="https://sexynearme.com/"], a[href^="https://syndicate.contentsserved.com/"], div[id*="MarketGid"], [data-role="tile-ads-module"], [href^="https://charmingdatings.life/"], a[href^="https://adclick.g.doubleclick.net/"], div[id^="optidigital-adslot"], [href^="https://antiagingbed.com/discount/"] > img, a[href^="https://ab.advertiserurl.com/aff/"], a[href^="https://prf.hn/click/"][href*="/camref:"] > img, a[href^="https://6-partner.com/"], a[href^="https://click.linksynergy.com/fs-bin/"] > img, a[href^="https://helmethomicidal.com/"], [data-taboola-options], a[href^="https://dl-protect.net/"], a[href^="https://twinrdsrv.com/"], a[href^="https://www.dating-finder.com/signup/?ai_d="], a[href^="https://claring-loccelkin.com/"], a[href^="https://bc.game/"], div[id^="st"][style^="z-index: 999999999;"], guj-ad, a[href^="https://a.medfoodsafety.com/"], a[href^="https://postback1win.com/"], a[href^="https://click.dtiserv2.com/"], display-ad-component, div[data-alias="300x250 Ad 2"], a[href^="https://ausoafab.net/"], div[data-ad-wrapper], amp-connatix-player, a[href^="https://stardomcoit.com/"], [href^="https://istlnkcl.com/"], a[href^="https://chaturbate.com/in/?"], a[href^="https://go.tmrjmp.com"], app-advertisement, div[data-id-advertdfpconf], div[data-adzone], a[href^="http://adultfriendfinder.com/go/"], [href^="https://join3.bannedsextapes.com"], [id^="ad_slider"], [href^="https://ap.octopuspop.com/click/"] > img, a[href^="http://www.iyalc.com/"], a[href^="https://landing.brazzersnetwork.com/"], [href^="https://track.aftrk1.com/"], a[href^="https://italarizege.xyz/"], a[href^="https://cam4com.go2cloud.org/"], a[href^="https://www.dating-finder.com/?ai_d="], a[href^="https://track.ultravpn.com/"], a[href^="https://banners.livepartners.com/"], a[href^="https://engine.phn.doublepimp.com/"], [href^="https://mypillow.com/"] > img, a[href^="http://www.friendlyduck.com/AF_"], a[href^="https://go.cmtaffiliates.com/"], a[href*="&maxads="], [href^="https://optimizedelite.com/"] > img, a[href*="//jjgirls.com/sex/Chaturbate"], a[href^="https://clixtrac.com/"], a[href^="https://trk.softonixs.xyz/"], a[href^="https://go.admjmp.com"], a[href^="https://twinrdsyte.com/"], a[href^="https://www.goldenfrog.com/vyprvpn?offer_id="][href*="&aff_id="], a[href^="https://s.zlinkr.com/"], a[href^="https://billing.purevpn.com/aff.php"] > img, a[href^="https://losingoldfry.com/"], a[href^="http://join.brokestraightboys.com/track/"], a[href^="https://www.adultempire.com/"][href*="?partner_id="], a[href^="https://www.googleadservices.com/pagead/aclk?"] > img, a[href^="https://www.mrskin.com/tour"], [href^="https://join.playboyplus.com/track/"], a[href^="https://go.bbrdbr.com"], a[href^="https://www.privateinternetaccess.com/"] > img, div[id^="mrec-leaderboard-"], a[href^=" https://www.friendlyduck.com/AF_"], a[href^="http://partners.etoro.com/"], a[href^="http://tc.tradetracker.net/"] > img, a[href^="https://go.xlviirdr.com"], a[href^="https://static.fleshlight.com/images/banners/"], div[id*="ScriptRoot"], a[href^="https://s.zlink3.com/"], a[href^="https://www.infowarsstore.com/"] > img, a[href^="https://bongacams2.com/track?"], [data-ad-name], [href="https://chaturbate.jjgirls.com/"] > img, [href^="https://zstacklife.com/"] img, [href^="https://www.hostg.xyz/"] > img, a[href^="https://get.surfshark.net/aff_c?"][href*="&aff_id="] > img, a[href^="https://lead1.pl/"], a[href^="https://service.bv-aff-trx.com/"], a[href^="https://tc.tradetracker.net/"] > img, a[href^="https://ad.doubleclick.net/"], a[href^="https://click.hoolig.app/"], a[href^="https://gamingadlt.com/?offer="], a[href^="https://www.friendlyduck.com/AF_"], div[data-dfp-id], div[id^="ad_position_"], div[id^="dfp-ad-"], div[id^="div-ads-"], a[onclick^="window.location.replace('https://random-affiliate.atimaze.com/"], div[id^="ezoic-pub-ad-"], gpt-ad, ps-connatix-module, a[href^="https://go.xxxjmp.com"], a[href^="https://www.bet365.com/"][href*="affiliate="], a[href^="https://get-link.xyz/"], a[href^="https://mediaserver.entainpartners.com/renderBanner.do?"], [data-css-class="dfp-inarticle"], a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"] + .ob_source, aside[id^="adrotate_widgets-"], div[id^="rc-widget-"], div[id^="zergnet-widget"], a[href^="https://www.financeads.net/tc.php?"], [href^="https://a.acebet.com/api/click?"], a[href^="https://go.dmzjmp.com"], [class^="tile-picker__CitrusBannerContainer-sc-"], [data-wpas-zoneid], [href^="https://www.cloudways.com/en/?id"], a[href^="https://ad.zanox.com/ppc/"] > img, [href^="https://awbbjmp.com/"], [name^="google_ads_iframe"], a[href^="http://www.h4trck.com/"], [data-ez-name], [href^="https://glersakr.com/"], [data-freestar-ad][id], AD-SLOT, a[href^="https://ak.psaltauw.net/"], a[href^="https://iqbroker.com/"][href*="?aff="], a[href^="https://lnkxt.bannerator.com/"], [data-ad-module], [id^="section-ad-banner"], a[href^="https://www.nutaku.net/signup/landing/"], span[data-ez-ph-id], [href^="https://join.girlsoutwest.com/"], a[href^="https://tm-offers.gamingadult.com/"], a[onmousedown^="this.href='https://paid.outbrain.com/network/redir?"], a[href^="https://go.rmhfrtnd.com"], a[href^="https://mmwebhandler.aff-online.com/"], a[href^="https://syndication.dynsrvtbg.com/"], a[href^="https://go.mnaspm.com/"], div[data-ad-targeting], div[id^="lazyad-"], img[src^="https://s-img.adskeeper.com/"], a[href^="http://revolvemockerycopper.com/"], [data-asg-ins], a[href^="https://s.gentlefieldpattern.com/"], a[href^="https://financeads.net/tc.php?"], a[href^="https://random-affiliate.atimaze.com/"], a[href^="https://go.grinsbest.com/"], [data-testid="prism-ad-wrapper"], [href^="https://mystore.com/"] > img, amp-embed[type="taboola"], a[href^="https://syndication.exoclick.com/"], div[id^="taboola-stream-"], img[src^="https://images.purevpnaffiliates.com"], zeus-ad, [href^="https://groorsoa.net/"], a[href^="https://black77854.com/"], a[href^="https://ismlks.com/"], [data-identity="adhesive-ad"], a[href^="https://natour.naughtyamerica.com/track/"], a[href^="https://s.zlinkd.com/"], AMP-AD, div[class$="-adlabel"], div[id^="adrotate_widgets-"], [data-m-ad-id], a[href^="https://aj1070.online/"], a[href^="https://a.medfoodhome.com/"], [href^="http://clicks.totemcash.com/"], a[href^="https://go.hpyjmp.com"], [href^="https://www.restoro.com/"], atf-ad-slot, [data-desktop-ad-id], a[href^="http://www.adultempire.com/unlimited/promo?"][href*="&partner_id="], a[href^="https://trk.nfl-online-streams.club/"], amp-ad-custom, [href^="http://www.mypillow.com/"] > img, span[id^="ezoic-pub-ad-placeholder-"], a[href^="https://www.highcpmrevenuenetwork.com/"], a[href^="https://tracking.avapartner.com/"], a[href^="https://join.sexworld3d.com/track/"], a[href^="https://zirdough.net/"], [class^="s2nPlayer"], a[href^="https://ads.planetwin365affiliate.com/"], a[href^="https://bngpt.com/"], [data-testid="commercial-label-taboola"], a[href^="https://hot-growngames.life/"], a[href^="https://pubads.g.doubleclick.net/"], div[data-adunit-path], a[href^="https://camfapr.com/landing/click/"], a[href^="https://1winpb.com/"], a[href^="https://a.bestcontentoperation.top/"], a[href^="https://join.dreamsexworld.com/"], a[href^="https://osfultrbriolenai.info/"], a[href^="https://playnano.online/offerwalls/?ref="], a[href^="https://streamate.com/landing/click/"], a[href^="https://track.adform.net/"], amp-fx-flying-carpet, a[href*=".adsrv.eacdn.com/"], a[href^="https://go.xxxiijmp.com"], a[href^="https://offhandpump.com/"], div[class^="Adstyled__AdWrapper-"], div[id^="apn_native_ad_slot_"], a[href^="http://sarcasmadvisor.com/"], div[id^="gpt_ad_"], [href^="http://mypillow.com/"] > img, a[href*=".engine.adglare.net/"], [data-ad-manager-id], a[href^="https://s.zlinkn.com/"], [href="//sexcams.plus/"], [data-rc-widget], a[href^="https://a-ads.com/"], a[href^="https://a.adtng.com/"], a[href^="https://jaxofuna.com/"], a[href^="https://pb-imc.com/"], a[href^="https://pb-track.com/"], a[href^="https://s.zlinkt.com/"], a[href^="https://www.brazzersnetwork.com/landing/"], a[href^="https://slkmis.com/"], [onclick*="content.ad/"], [data-type="ad-vertical"], div[data-adunit], [data-testid^="taboola-"], div[id^="crt-"][style], div[ow-ad-unit-wrapper], a[href^="https://go.bushheel.com/"], a[href*=".g2afse.com/"], a[href^="https://traffdaq.com/"], a[href^="https://t.aslnk.link/"], a[href^="https://go.strpjmp.com/"], a[href^="https://www.toprevenuegate.com/"], a[style="width:100%;height:100%;z-index:10000000000000000;position:absolute;top:0;left:0;"], a[href^="https://gml-grp.com/"], a[href^="https://www.get-express-vpn.com/offer/"], [href^="https://www.avantlink.com/click.php"] img, [id^="div-gpt-ad"], a[href^="https://ctrdwm.com/"], a[href^="https://go.skinstrip.net"][href*="?campaignId="], [href^="https://ad1.adfarm1.adition.com/"], a[href^="https://getmatchedlocally.com/"], a[href^="https://go.xlviiirdr.com"], a[href^="https://join.virtuallust3d.com/"], a[href^="https://s.cant3am.com/"], a[href^="https://t.ajrkm3.com/"], a[href^="https://t.ajrkm1.com/"], a[href^="https://torguard.net/aff.php"] > img, a[href^="https://www.dql2clk.com/"], a[href^="https://join.bannedsextapes.com/track/"], div[data-ad-placeholder], a[href*=".foxqck.com/"], a[href^="http://stickingrepute.com/"], a[href^="https://go.xtbaffiliates.com/"], [href^="https://rpwmct.com/"], [data-d-ad-id], [class^="div-gpt-ad"], a[href^="//s.zlinkd.com/"], broadstreet-zone-container, a[href^="https://a.bestcontentweb.top/"], a[href^="https://go.hpyrdr.com/"], a[href^="https://go.xxxijmp.com"], a[href^="https://identicaldrench.com/"], a[href^="https://loboclick.com/"], a[href^="https://s.eunow4u.com/"], a[href^="https://www.highperformancecpmgate.com/"], div[id^="ad-div-"], div[id^="ad-position-"], [href^="https://ilovemyfreedoms.com/landing-"], a[href^="https://s.ma3ion.com/"], a[href^="https://t.ajump1.com/"], .grid > .container > #aside-promotion, #ydoktruqcjlddjf) {
+      position: absolute !important;
+      clip-path: inset(100%) !important;
+    }
+  </style>
+  <script
+    data-scrapbook-elem="basic-loader">(function () { var k1 = "data-scrapbook-shadowdom", k2 = "data-scrapbook-canvas", k3 = "data-scrapbook-input-indeterminate", k4 = "data-scrapbook-input-checked", k5 = "data-scrapbook-option-selected", k6 = "data-scrapbook-input-value", k7 = "data-scrapbook-textarea-value", k8 = "data-scrapbook-adoptedstylesheets", k9 = /^data-scrapbook-adoptedstylesheet-(\d+)$/, k10 = "data-scrapbook-shadowdom-mode", k11 = "data-scrapbook-shadowdom-clonable", k12 = "data-scrapbook-shadowdom-delegates-focus", k13 = "data-scrapbook-shadowdom-serializable", k14 = "data-scrapbook-shadowdom-slot-assignment", k15 = "data-scrapbook-slot-assigned", k16 = "data-scrapbook-slot-index", k17 = /^scrapbook-slot-index=(\d+)$/, k18 = '/scrapbook-slot-index', d = document, r = d.documentElement, $s = !!r.attachShadow, $as = !!d.adoptedStyleSheets, $c = !!window.HTMLCanvasElement, $sa = !!d.createElement('slot').assign, sle = [], sls = [], slt = function (r) { if ($sa) { var E = r.childNodes, i, e, s, m; for (i = 0; i < E.length; i++) { e = E[i]; if (e.nodeType === 8) { s = e.nodeValue; if (m = s.match(k17)) { s = e.nextSibling; if (s.nodeType === 3) { sls[m[1]] = s; } r.removeChild(e); i--; } else if (s === k18) { r.removeChild(e); i--; } } } } }, sl = function () { var i = sle.length, j, d, e; while (i--) { d = sle[i]; e = d.elem; d = d.value.split(','); j = d.length; while (j--) { d[j] = sls[parseInt(d[j], 10)]; } try { try { e.assign.apply(e, d); } catch (ex) { if (ex.message.includes('must have a callable @@iterator')) { e.assign(d); } else { throw ex; } } } catch (ex) { console.error(ex); } } }, asl = (function (r) { var l = [], E, i, e, m, c, j; if ($as) { E = r.attributes; i = E.length; while (i--) { e = E[i]; if (!(m = e.nodeName.match(k9))) { continue; } c = l[m[1]] = new CSSStyleSheet(); r.removeAttribute(m[0]); m = e.nodeValue.split('\n\n'); j = m.length; while (j--) { try { m[j] && c.insertRule(m[j]); } catch (ex) { console.error(ex); } } } } return l; })(r), as = function (d, e) { var l, i, I; if ($as && (l = e.getAttribute(k8)) !== null) { l = l.split(',').map(i => asl[i]); d.adoptedStyleSheets = d.adoptedStyleSheets.concat(l); e.removeAttribute(k8); } }, fn = function (r) { var E = r.querySelectorAll ? r.querySelectorAll("*") : r.getElementsByTagName("*"), i = E.length, e, d, s, m; while (i--) { e = E[i]; s = e.shadowRoot; if ($s && (d = e.getAttribute(k1))) { if (!s) { try { s = e.attachShadow({ mode: (m = e.getAttribute(k10)) !== null ? m : 'open', clonable: e.hasAttribute(k11), delegatesFocus: e.hasAttribute(k12), serializable: e.hasAttribute(k13), slotAssignment: (m = e.getAttribute(k14)) !== null ? m : void 0, }); s.innerHTML = d; } catch (ex) { console.error(ex); } } e.removeAttribute(k1); e.removeAttribute(k10); e.removeAttribute(k11); e.removeAttribute(k12); e.removeAttribute(k13); e.removeAttribute(k14); } if ($c && (d = e.getAttribute(k2)) !== null) { (function () { var c = e, g = new Image(); g.onload = function () { c.getContext('2d').drawImage(g, 0, 0); }; g.src = d; })(); e.removeAttribute(k2); } if ((d = e.getAttribute(k3)) !== null) { e.indeterminate = true; e.removeAttribute(k3); } if ((d = e.getAttribute(k4)) !== null) { e.checked = d === 'true'; e.removeAttribute(k4); } if ((d = e.getAttribute(k5)) !== null) { e.selected = d === 'true'; e.removeAttribute(k5); } if ((d = e.getAttribute(k6)) !== null) { e.value = d; e.removeAttribute(k6); } if ((d = e.getAttribute(k7)) !== null) { e.value = d; e.removeAttribute(k7); } if ($sa && (d = e.getAttribute(k15)) !== null) { sle.push({ elem: e, value: d }); e.removeAttribute(k15); } if ($sa && (d = e.getAttribute(k16)) !== null) { sls[d] = e; e.removeAttribute(k16); } if (s) { slt(e); as(s, e); fn(s); } } }; as(d, r); fn(d); sl(); })()</script>
+</body>
+
+</html>
